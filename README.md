@@ -8,7 +8,7 @@
 [![Tests Passing](https://img.shields.io/badge/Tests-35%20Passed-1D9E75?logo=checkmarx)](test/)
 [![Platform](https://img.shields.io/badge/Platform-Android-4CAF50)]()
 
-**RoshanGhar** is a transparent, offline-first solar engineering and financial calculation application purpose-built for Pakistani homeowners, businesses, and electricians. It demystifies solar system sizing by eliminating predatory installer markups and providing rigorous, deterministic engineering math tailored to Pakistan's climate, grid tariffs, and solar irradiance.
+**RoshanGhar - Hacktoberfest 2026** is a transparent, offline-first solar engineering and financial calculation application purpose-built for Pakistani homeowners, businesses, and electricians. It demystifies solar system sizing by eliminating predatory installer markups and providing rigorous, deterministic engineering math tailored to Pakistan's climate, grid tariffs, and solar irradiance.
 
 ---
 
